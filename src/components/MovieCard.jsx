@@ -1,6 +1,5 @@
 import React from "react";
 
-
 const MovieCard = ({
   movie: { title, vote_average, poster_path, release_date, original_language },
 }) => {
@@ -10,7 +9,7 @@ const MovieCard = ({
         src={
           poster_path
             ? `https://image.tmdb.org/t/p/w500/${poster_path}`
-            : "./src/assets/no-movie.png"
+            : "./assets/no-movie.png"
         }
         alt={title}
       />
@@ -20,7 +19,7 @@ const MovieCard = ({
 
         <div className="content">
           <div className="rating">
-            <img src="./src/assets/star.svg" alt="Star Icon" />
+            <img src="./assets/star.svg" alt="Star Icon" />
             <p>{vote_average ? vote_average.toFixed(1) : "N/A"}</p>
           </div>
 
@@ -36,4 +35,5 @@ const MovieCard = ({
     </div>
   );
 };
+
 export default MovieCard;

@@ -68,7 +68,7 @@ function App() {
       <div className="pattern" />
       <div className="wrapper">
         <header>
-          <img src="./src/assets/hero.png" alt="Hero banner" />
+          <img src="./assets/hero.png" alt="Hero banner" />
           <h1>
             Find <span className="text-gradient">Movies</span> You'll Enjoy
             Without The Hassle
